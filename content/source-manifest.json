@@ -1,0 +1,2026 @@
+[
+  {
+    "source_url": "https://splibraries.org/images/library-mouseover/Childs.jpg",
+    "local_path": "web/assets/images/branches/childs-park.jpg",
+    "sha256": "e313ed101b201a2003236d1c7b6b688f4c8e672f05194b5920dfd733c8f5bb37",
+    "size": 163032,
+    "fetched_at": "2026-07-19",
+    "media_class": "library image"
+  },
+  {
+    "source_url": "https://splibraries.org/images/library-mouseover/Johnson.jpg",
+    "local_path": "web/assets/images/branches/johnson.jpg",
+    "sha256": "e507b78bf0ba44e8fc3e8d2fa264e61e2b29a16e5f4d755942fb89495da68a97",
+    "size": 202493,
+    "fetched_at": "2026-07-19",
+    "media_class": "library image"
+  },
+  {
+    "source_url": "https://splibraries.org/images/library-mouseover/Main.jpg",
+    "local_path": "web/assets/images/branches/main.jpg",
+    "sha256": "db6e2d0e05fcad2adbf43c56da9345e8f146bc8628ac057450d1da918af97409",
+    "size": 164440,
+    "fetched_at": "2026-07-19",
+    "media_class": "library image"
+  },
+  {
+    "source_url": "https://splibraries.org/images/library-mouseover/MirrorLake.jpg",
+    "local_path": "web/assets/images/branches/mirror-lake.jpg",
+    "sha256": "fdbe64a763d5764f1a3a6b2902c70c79af0e8060669bbd26f2a5b3ed772e11c3",
+    "size": 256790,
+    "fetched_at": "2026-07-19",
+    "media_class": "library image"
+  },
+  {
+    "source_url": "https://splibraries.org/images/library-mouseover/NorthBranch.jpg",
+    "local_path": "web/assets/images/branches/north.jpg",
+    "sha256": "8c89c823305bc3bc8fd251b3dc8f2398ee8d850f157e38af0641394ad85d1db2",
+    "size": 214582,
+    "fetched_at": "2026-07-19",
+    "media_class": "library image"
+  },
+  {
+    "source_url": "https://splibraries.org/images/library-mouseover/SouthBranch.jpg",
+    "local_path": "web/assets/images/branches/south.jpg",
+    "sha256": "27beb33d66f9c6fc866350086c6e43d12c46533806ec9282f58e142ddd42cdd7",
+    "size": 183632,
+    "fetched_at": "2026-07-19",
+    "media_class": "library image"
+  },
+  {
+    "source_url": "https://splibraries.org/images/library-mouseover/west.jpg",
+    "local_path": "web/assets/images/branches/west.jpg",
+    "sha256": "ba03cdd8c839cfa7c740b8b8bd12ecde0157e6bccd0d7cbe22a7e45f44272027",
+    "size": 192684,
+    "fetched_at": "2026-07-19",
+    "media_class": "library image"
+  },
+  {
+    "source_url": "https://splibraries.org/images/StPeteLibraryLogo-Web%20Banner.png",
+    "local_path": "web/assets/images/library-logo.png",
+    "sha256": "39a8345b53e6315564ea945c91be3d06af4c8b13a81d2f5be11296c3da12e55f",
+    "size": 65405,
+    "fetched_at": "2026-07-19",
+    "media_class": "library image"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/1915%20in%20Books%20and%20Literature.pdf",
+    "local_path": "web/pdf/1915 in Books and Literature.pdf",
+    "sha256": "9dce5cac5fc4fa23af8f3da68a214ed47954ca2f437e1e865643c7e22849e43d",
+    "size": 504445,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/2014winterhours.pdf",
+    "local_path": "web/pdf/2014winterhours.pdf",
+    "sha256": "4ddbbde79dbd55a24b745df4feb9d406d19109dbaf5280a8ee389c5692da932c",
+    "size": 190500,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/2016%20aarp%20vita%20tax%20schedule.pdf",
+    "local_path": "web/pdf/2016 aarp vita tax schedule.pdf",
+    "sha256": "d64b2a1cb7b9d0a6dbcb53f8fc27c489d9a0c86b53b8fce1cc3fbb0785add51d",
+    "size": 200246,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/20160321%20PPLC%20Sirsi%20Transition%20PR.pdf",
+    "local_path": "web/pdf/20160321 PPLC Sirsi Transition PR.pdf",
+    "sha256": "fb572e36e864c1367894f0d1630c3388d2472ff760926d390b88526caf0ae159",
+    "size": 190529,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/2017%20Current%20Yearbooks.pdf",
+    "local_path": "web/pdf/2017 Current Yearbooks.pdf",
+    "sha256": "f3769fdaae64c0aa5f98db9a60a81b712e3cde686628dccfe83a4d66555f0ba4",
+    "size": 303778,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/201709%20Labor%20Day.pdf",
+    "local_path": "web/pdf/201709 Labor Day.pdf",
+    "sha256": "a9397f4aedf5c4dabf85f9e1face7dc77af476f15bc4517901863c9f8f993d47",
+    "size": 665046,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/2019%20%20June%20Current%20Yearbooks.pdf",
+    "local_path": "web/pdf/2019  June Current Yearbooks.pdf",
+    "sha256": "f328929ba2a7de91909362f9938fcc534bed8ded71da9622842ddafb2c2e1a1d",
+    "size": 303785,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/50sfriendsposter.pdf",
+    "local_path": "web/pdf/50sfriendsposter.pdf",
+    "sha256": "4c5c910f1fd816c8604f77b8a2b4afd38f0953153c6c2391597f48a53130da90",
+    "size": 436229,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Antique%20Appraisal%20Nov%208%202014.pdf",
+    "local_path": "web/pdf/Antique Appraisal Nov 8 2014.pdf",
+    "sha256": "e94b92d6ed588bf7462db5796111e8fa5bf059749b02295c4983394db2752f8a",
+    "size": 770388,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Black%20History%20Readalouds.pdf",
+    "local_path": "web/pdf/Black History Readalouds.pdf",
+    "sha256": "030f8ca4767b3c5db0d237e1d424758dfe3b44402888d82950ff4ed176b5525e",
+    "size": 484879,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/CBW%20Bookmark%20Contest2018.pdf",
+    "local_path": "web/pdf/CBW Bookmark Contest2018.pdf",
+    "sha256": "83e85a6f1c8b1ec35dcf1d7d0acaf67daf3a9754a58642dfe15ca2b4908fcb9a",
+    "size": 383801,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/2015-16_SSYRA_List_Grades_3-.pdf",
+    "local_path": "web/pdf/Childrens/2015-16_SSYRA_List_Grades_3-.pdf",
+    "sha256": "e07c41eff6cd6357634d996e10278e586327787de5e1c8b94c36420edc433049",
+    "size": 59301,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/2015-16_SSYRA_List_Grades_6-.pdf",
+    "local_path": "web/pdf/Childrens/2015-16_SSYRA_List_Grades_6-.pdf",
+    "sha256": "d77642523f40192ed0fa93496454289817d3c5d29fa9e073e685a5fcafb6ab26",
+    "size": 59257,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/2016-17%20SSYRA%20Annotated%20List%20Middle%20School.pdf",
+    "local_path": "web/pdf/Childrens/2016-17 SSYRA Annotated List Middle School.pdf",
+    "sha256": "f619088d7dbcae12fa0ad367185d2232d5425b2d78de02642a91c9e1a91577a7",
+    "size": 117683,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/2016-17%20ssyra%20annotated%20list%20elementary.pdf",
+    "local_path": "web/pdf/Childrens/2016-17 ssyra annotated list elementary.pdf",
+    "sha256": "334904777cbf81e4ae42095f332df048ab8e52171c2108791f6d4af6a9fbe93c",
+    "size": 118198,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/2018%20Fall%20Early%20Literacy%20Flyer%20orange%20font.pdf",
+    "local_path": "web/pdf/Childrens/2018 Fall Early Literacy Flyer orange font.pdf",
+    "sha256": "880a35d953055fbcabe94691ba1426f4fe5e32da0074da94c6c621470483baab",
+    "size": 551897,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/3-4geography2015.pdf",
+    "local_path": "web/pdf/Childrens/3-4geography2015.pdf",
+    "sha256": "2746afa758dca74dc8841638bae0a88504b98a6657717081bd65cef28fe68b04",
+    "size": 342535,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/3-5_2017-18_ssyra_annotated_list__1_.pdf",
+    "local_path": "web/pdf/Childrens/3-5_2017-18_ssyra_annotated_list__1_.pdf",
+    "sha256": "e827a290839a199ccf6174c4e700a14b7e3e7281ac086dbab5c86fffc39b9781",
+    "size": 680944,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/3-5_2018-19_ssyra_annotated_list.pdf",
+    "local_path": "web/pdf/Childrens/3-5_2018-19_ssyra_annotated_list.pdf",
+    "sha256": "dc08d6cc1c4285909c3f87fc5f6ede9a67f6ccceea2ebf3b4540bfe110ce681a",
+    "size": 790708,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/3-5_2019-20_ssyra_annotated_list.pdf",
+    "local_path": "web/pdf/Childrens/3-5_2019-20_ssyra_annotated_list.pdf",
+    "sha256": "fb91c3988bab486d50e7de5a640d10953b9bc0c8385ad1b5fdf73d97d27339fc",
+    "size": 1285687,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/5-6geography2015.pdf",
+    "local_path": "web/pdf/Childrens/5-6geography2015.pdf",
+    "sha256": "c22bd0783716d5a4935367c000dc1fecf78df334dd873175ddb8d3ee51939431",
+    "size": 352748,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/6-8_2017-18_ssyra_annotated_list.pdf",
+    "local_path": "web/pdf/Childrens/6-8_2017-18_ssyra_annotated_list.pdf",
+    "sha256": "f9c8e5f69b5349c19cd0864bd7b691a3b9110b6ad7cae9f522888629c470206f",
+    "size": 204295,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/6-8_2018-19_ssyra_annotated_list__1_.pdf",
+    "local_path": "web/pdf/Childrens/6-8_2018-19_ssyra_annotated_list__1_.pdf",
+    "sha256": "156e62e9203245731833e27aca77b8427bbe8335cca56f2039a9e09609f2560a",
+    "size": 681261,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/6-8_annotated_list_2019-2020.pdf",
+    "local_path": "web/pdf/Childrens/6-8_annotated_list_2019-2020.pdf",
+    "sha256": "81407ed6f6939aac018a15293b51667650b0facc227ad05ab7228cb639ce74b7",
+    "size": 1568162,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/A%20Turkey%20for%20Thanksgiving%202016.pdf",
+    "local_path": "web/pdf/Childrens/A Turkey for Thanksgiving 2016.pdf",
+    "sha256": "66d5014a1a116eb86de6466d29482eccada869606c122eb1afcf6598cefc7443",
+    "size": 228290,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/April%20%20Puppet%20Show%202017%20slurpy%20burpy%20bear.pdf",
+    "local_path": "web/pdf/Childrens/April  Puppet Show 2017 slurpy burpy bear.pdf",
+    "sha256": "0e49ed0ba14baf5597cb30d9f3e695ef0118c9d9bfebbfdf5ee91cc35e2e5568",
+    "size": 447378,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/Bookaneers.pdf",
+    "local_path": "web/pdf/Childrens/Bookaneers.pdf",
+    "sha256": "caaef2bf0ce8a1e00eb738bb97ee81a1733beaa310c165fcdd68743bc5d2ad94",
+    "size": 601027,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/Builders%20and%20Bricks.pdf",
+    "local_path": "web/pdf/Childrens/Builders and Bricks.pdf",
+    "sha256": "790c10c7059e644c710e52cebeda3a63ef9cec9ef1e37ba00f6c9528563fbe4c",
+    "size": 276631,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/CBW%20Bookmark%20Contest%202015%20final%20in%20pdf.pdf",
+    "local_path": "web/pdf/Childrens/CBW Bookmark Contest 2015 final in pdf.pdf",
+    "sha256": "bfbee17e06d93d49bdf22f1757a346afa294707f0e26060cb3351f4feb3774ca",
+    "size": 726480,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/CBW%20Bookmark%20Contest%202016%20deadline%20extended.pdf",
+    "local_path": "web/pdf/Childrens/CBW Bookmark Contest 2016 deadline extended.pdf",
+    "sha256": "4c90ce7ce13875273a7d6d57cc9d1142ce07b00025ec7063c71997135df28136",
+    "size": 421491,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/CBW%20Bookmark%20Contest%202016.pdf",
+    "local_path": "web/pdf/Childrens/CBW Bookmark Contest 2016.pdf",
+    "sha256": "8aa9f0a8889d53d55694e23a8a105a02b08e8804db1b9a1e2b39286f51328d94",
+    "size": 421789,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/CBW%20Bookmark%20Contest%202017%20in%20pdf.pdf",
+    "local_path": "web/pdf/Childrens/CBW Bookmark Contest 2017 in pdf.pdf",
+    "sha256": "45673a596d276a4a4b11cc903d8457f92b62bab592b50281f1af6c0550cdfd31",
+    "size": 384734,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/CBW%20Bookmark%20Contest%20entry%20form%202019.pdf",
+    "local_path": "web/pdf/Childrens/CBW Bookmark Contest entry form 2019.pdf",
+    "sha256": "d894b961b623ee52cc8290bd11ff82be02fb329957f02930402ff419f5237f89",
+    "size": 223820,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/CBW%20Bookmark%20Contest2018.pdf",
+    "local_path": "web/pdf/Childrens/CBW Bookmark Contest2018.pdf",
+    "sha256": "83e85a6f1c8b1ec35dcf1d7d0acaf67daf3a9754a58642dfe15ca2b4908fcb9a",
+    "size": 383801,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/Elementary%20Flyer%20summer%202017.pdf",
+    "local_path": "web/pdf/Childrens/Elementary Flyer summer 2017.pdf",
+    "sha256": "8238cf38aecc156e6db7eda006b7f3f7669ee4fb6ca09b23b3bf3868a007c733",
+    "size": 9462621,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/Fall2017EarlyLiteracy.pdf",
+    "local_path": "web/pdf/Childrens/Fall2017EarlyLiteracy.pdf",
+    "sha256": "f85311fef15a98cfc443f544347666b49db696f04cc516223cb981f5a52cfef4",
+    "size": 946777,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/Family%20kickoff%20poster%202017.pdf",
+    "local_path": "web/pdf/Childrens/Family kickoff poster 2017.pdf",
+    "sha256": "812f57ee033f0ec5939e903d66c01d57fc2a4883f400fd23fa7724d3838b94cb",
+    "size": 608484,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/Grinchmas%202016%20flyer.pdf",
+    "local_path": "web/pdf/Childrens/Grinchmas 2016 flyer.pdf",
+    "sha256": "535e456a0bf7b66bd66b35a1275969bf80961637338adf067b97f1e8ca61097b",
+    "size": 305437,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/HP%20escape%20room%20poster.pdf",
+    "local_path": "web/pdf/Childrens/HP escape room poster.pdf",
+    "sha256": "291b0168d8a4e61eba78c51522adb3c563e153e5457e2dc754a8aa33b1893fa0",
+    "size": 503467,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/K-2geography2015.pdf",
+    "local_path": "web/pdf/Childrens/K-2geography2015.pdf",
+    "sha256": "448d0e297347ae0fa91d2043ac39b5941939bc4f3f14e37d37f732619527a5f2",
+    "size": 381825,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/Library%20Newsletter%20K-5%20-%208%205x11_FINAL10.pdf",
+    "local_path": "web/pdf/Childrens/Library Newsletter K-5 - 8 5x11_FINAL10.pdf",
+    "sha256": "d210b04c37ba5714d2103a9d365f3a0b8675bc194b46bf05961f30c2a0581191",
+    "size": 2366690,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/Library%20lympics%20Feb%202018.pdf",
+    "local_path": "web/pdf/Childrens/Library lympics Feb 2018.pdf",
+    "sha256": "5aa2f495b4e06d3676fc6e1844feab84666ba45de659ac707f33eb226a4e3abf",
+    "size": 1156793,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/Main%20Summer%20Poster2.pdf",
+    "local_path": "web/pdf/Childrens/Main Summer Poster2.pdf",
+    "sha256": "54c5d0273e818b9ed1620110dcedb855f78138a92f8c1347b5bb1982054b0d32",
+    "size": 325931,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/March%20Puppet%20Show%202017.pdf",
+    "local_path": "web/pdf/Childrens/March Puppet Show 2017.pdf",
+    "sha256": "6bff7138e12710415e41444761f3b5d5e66eccce553d0daff0d15ebd7aa4f878",
+    "size": 566262,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/March%20Puppet%20Show%202018%20rev%20mmm.pdf",
+    "local_path": "web/pdf/Childrens/March Puppet Show 2018 rev mmm.pdf",
+    "sha256": "7184a50f656fda6f2e462939d2c8f3f3980dd80ced655ef9d3a40d1dff428d41",
+    "size": 602246,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/Mayors%20Challenge%203-5%20-%208%205x11%20insert_Combined%20F.pdf",
+    "local_path": "web/pdf/Childrens/Mayors Challenge 3-5 - 8 5x11 insert_Combined F.pdf",
+    "sha256": "94d108a657ca1db8c90b341636dd630097c8f08358f96970e2c677893b1e2ddc",
+    "size": 814479,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/Mayors%20Challenge%20k-2%20-%208%205x11%20insert_Combined%20F2.pdf",
+    "local_path": "web/pdf/Childrens/Mayors Challenge k-2 - 8 5x11 insert_Combined F2.pdf",
+    "sha256": "66eebbcda9310f084c0315143bda437eee977cb6cad588d8c6c28fd7b8a2b71a",
+    "size": 660368,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/MirrorLakeScavengerHuntFinal.pdf",
+    "local_path": "web/pdf/Childrens/MirrorLakeScavengerHuntFinal.pdf",
+    "sha256": "bda3340ee7fac751c96614f0c8253bb39fcd8ae811d353a5e1a53f816df4ad7c",
+    "size": 818424,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/November%20Puppet%20Show%202017.pdf",
+    "local_path": "web/pdf/Childrens/November Puppet Show 2017.pdf",
+    "sha256": "e1241a50c0a7ba2f45a56a49845bf47537e0d812ef7b2df7cbc3d95025d6dba7",
+    "size": 622273,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/PreKGameFinal.pdf",
+    "local_path": "web/pdf/Childrens/PreKGameFinal.pdf",
+    "sha256": "39886b44a179ce327a8b5e87e331eddf32b7218de4bba78c0e3c276385108da8",
+    "size": 500559,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/Reading%20With%20the%20Rays%20Event%202018.pdf",
+    "local_path": "web/pdf/Childrens/Reading With the Rays Event 2018.pdf",
+    "sha256": "654b1786033a310e82d8ee46049e86a2efbfcf4099bccddeeb4d25c5d00d4090",
+    "size": 364506,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/Roll%20Over%20and%20Read%20flyer%202016.pdf",
+    "local_path": "web/pdf/Childrens/Roll Over and Read flyer 2016.pdf",
+    "sha256": "6bfcbff4385356303062c192e25e222f2f6c1d73d0afda0d13e4e6177b55891d",
+    "size": 493133,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/Roll%20Over%20and%20Read%20flyer%202017.pdf",
+    "local_path": "web/pdf/Childrens/Roll Over and Read flyer 2017.pdf",
+    "sha256": "d4a9d87a444ea9e81c00afc9d84c46b10e9f72b88d488eac1a5459f540b3d893",
+    "size": 831971,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/RollOverFlyer.pdf",
+    "local_path": "web/pdf/Childrens/RollOverFlyer.pdf",
+    "sha256": "dd506ee816b20c0ac28c1e4772b0094ee6b1c6dbdd3ff7ebdbdfda4ebb6148c7",
+    "size": 308884,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/S.T.R.E.A.M.%20Club%20Flyer.pdf",
+    "local_path": "web/pdf/Childrens/S.T.R.E.A.M. Club Flyer.pdf",
+    "sha256": "b52c51fde7014a04d8bef261f21998b5cecfaeef88fd8c7331b1cedb952a6aef",
+    "size": 402816,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/Santa%20Visits2016.pdf",
+    "local_path": "web/pdf/Childrens/Santa Visits2016.pdf",
+    "sha256": "be5c63183f66f1d8e15f373aa6930fa5c32a3a130892ccf15204f5b1bb697ad7",
+    "size": 376193,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/Santa%20Visits2017V3.pdf",
+    "local_path": "web/pdf/Childrens/Santa Visits2017V3.pdf",
+    "sha256": "9a6cd1b2f239208f331b09605d30a11b51a8f4af4a49cdf48f2335089dbcdf9a",
+    "size": 436963,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/Spelling%20Words%20Y%202013%20-%201%20\u0026%202%20grade.pdf",
+    "local_path": "web/pdf/Childrens/Spelling Words Y 2013 - 1 \u0026 2 grade.pdf",
+    "sha256": "3cccc6dc5e1553a81bad4a3a714e5ddbfdb9575c382d9edd9ad2544a3d2a0c88",
+    "size": 47523,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/Spelling%20Words%20Y%202013%20-%202%20\u0026%203%20grade.pdf",
+    "local_path": "web/pdf/Childrens/Spelling Words Y 2013 - 2 \u0026 3 grade.pdf",
+    "sha256": "6dcc91f93dc0e679c2385958bb3ef12a0704340d38ac21831f89ee074a3fec52",
+    "size": 40219,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/Spelling%20Words%20Y%202013%20-%203%20\u0026%204%20grade.pdf",
+    "local_path": "web/pdf/Childrens/Spelling Words Y 2013 - 3 \u0026 4 grade.pdf",
+    "sha256": "ade3f9c9686b0899e434db2362eb86dc30f0b34057bb35d3c3feee616b64fcba",
+    "size": 44590,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/Spelling%20Words%20Y%202013%20-%204%20\u0026%205%20grade.pdf",
+    "local_path": "web/pdf/Childrens/Spelling Words Y 2013 - 4 \u0026 5 grade.pdf",
+    "sha256": "534ca5d3bd78e075a5dc6018aff793c9abd80a4c23bd302444ed4a7a982f04be",
+    "size": 40012,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/Spelling%20Words%20Y%202013%20-%205%20\u0026%206%20grade.pdf",
+    "local_path": "web/pdf/Childrens/Spelling Words Y 2013 - 5 \u0026 6 grade.pdf",
+    "sha256": "359ac2666977d14c1c6437cc5c3cabb7fcd1301a8dfbeb0b236d9425b78120a8",
+    "size": 40690,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/Spelling%20Words%20Y%202013%20-%206%20to%207%20grade.pdf",
+    "local_path": "web/pdf/Childrens/Spelling Words Y 2013 - 6 to 7 grade.pdf",
+    "sha256": "8ea07d906cb61a41710ce7a2dc263d3dcacca5e440b5b8b80dc1d65bd92f9b1a",
+    "size": 35203,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/Spelling%20Words%20Y%202013%20-%20K%20to%201%20grade.pdf",
+    "local_path": "web/pdf/Childrens/Spelling Words Y 2013 - K to 1 grade.pdf",
+    "sha256": "5f368bc6f6d55568b96182982f5ec02055c5b7bce58d0e4ccb8d92874b706c17",
+    "size": 45658,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/Spelling%20Words%20Y%202013%20-%20Kindergarten.pdf",
+    "local_path": "web/pdf/Childrens/Spelling Words Y 2013 - Kindergarten.pdf",
+    "sha256": "d3e93e49f63e420e26d058b6314e6577e50a3a43ff15b0debefffb37db31e4f3",
+    "size": 42003,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/Spring%20%202016%20flyer.pdf",
+    "local_path": "web/pdf/Childrens/Spring  2016 flyer.pdf",
+    "sha256": "ba4545cacd4ec4fa682b00a7c58f7851d93b0198d95438ad62be6b8eac54aed1",
+    "size": 670454,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/SummerPrograms2016.pdf",
+    "local_path": "web/pdf/Childrens/SummerPrograms2016.pdf",
+    "sha256": "07832d8688b2d59dcd6f2a74ca981ece1fa5706cff662c334e254a366764eba2",
+    "size": 2366598,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/Theres%20a%20Monster%20Under%20My%20Bed.pdf",
+    "local_path": "web/pdf/Childrens/Theres a Monster Under My Bed.pdf",
+    "sha256": "3c87357f55221169f1d11b6204e2e27acd3aceee1c4f89c02d1a7353bbeab28a",
+    "size": 432480,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/Winter%20Holiday%20Puppet%20Show%20Photo%20Opportunity%20FlyerV3.pdf",
+    "local_path": "web/pdf/Childrens/Winter Holiday Puppet Show Photo Opportunity FlyerV3.pdf",
+    "sha256": "f7de263f939cf9025f2ded525bcba83fa54505651e6d4b210ae4997469c78b9d",
+    "size": 461081,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/annotated_book_list___2018-19.pdf",
+    "local_path": "web/pdf/Childrens/annotated_book_list___2018-19.pdf",
+    "sha256": "ef420918f71800b9f0f88e11b7e19c632df0dd6efac104a1beb1167cb601f95f",
+    "size": 658907,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/bookmarkwinners2015.pdf",
+    "local_path": "web/pdf/Childrens/bookmarkwinners2015.pdf",
+    "sha256": "817c0a74732bbf6bc9a38810180861c39d326b46f477da33449f7d4a6c1466dd",
+    "size": 2119422,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/dragonbash2019.pdf",
+    "local_path": "web/pdf/Childrens/dragonbash2019.pdf",
+    "sha256": "75b1195a670c9390ce76a6a3b8924e0402208270379a5d9ef228f6b8252c5104",
+    "size": 1223203,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/elem%20incenv%20game%202016%20FINALRevised.pdf",
+    "local_path": "web/pdf/Childrens/elem incenv game 2016 FINALRevised.pdf",
+    "sha256": "923966df1aea55f876904792d568ce76ff6c07186627c1475bc762342282999e",
+    "size": 1529972,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/elementary%20programs%20flyer%20fall%202018%20with%20tabbing%20updated%202%20mmm.pdf",
+    "local_path": "web/pdf/Childrens/elementary programs flyer fall 2018 with tabbing updated 2 mmm.pdf",
+    "sha256": "59d94b8ef3ebca59a57281225b4672052884f4910a854fd629bf42f5ad2952a9",
+    "size": 471359,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/febpuppet2017.pdf",
+    "local_path": "web/pdf/Childrens/febpuppet2017.pdf",
+    "sha256": "62870e808283d7ee6dacb56f1342ae76cc9099971e99a8854bca667ae9755b52",
+    "size": 595195,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/flyp2015gameboard.pdf",
+    "local_path": "web/pdf/Childrens/flyp2015gameboard.pdf",
+    "sha256": "8bb1aa499e775011e51999fd42879f8c432997ab6a6055a31987f475383a71ac",
+    "size": 1348338,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/januarypuppet2016.pdf",
+    "local_path": "web/pdf/Childrens/januarypuppet2016.pdf",
+    "sha256": "e5b3882d8e7c46330baf991db660e73bbbca0036db3f20d5d54cc81a747b91df",
+    "size": 536426,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/ssyra_jr._2019-2020_annotated_list.pdf",
+    "local_path": "web/pdf/Childrens/ssyra_jr._2019-2020_annotated_list.pdf",
+    "sha256": "9bc3e97a92fc72bb673a5598d352f2498d9071557300232070a02966331a7135",
+    "size": 1092337,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/storytime%20break%20May%202018.pdf",
+    "local_path": "web/pdf/Childrens/storytime break May 2018.pdf",
+    "sha256": "258bf93f5a83384ffbe603344e5269e0652921ba40f94011254f7550d07e2f69",
+    "size": 230392,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/storytime%20break%20aug%2019%20approved.pdf",
+    "local_path": "web/pdf/Childrens/storytime break aug 19 approved.pdf",
+    "sha256": "6b83f3e2be5ab9ec4e6b72b5997410358eeb37ef92765474bc7b7e1ced8a9dca",
+    "size": 839090,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/winterstorytime2016.pdf",
+    "local_path": "web/pdf/Childrens/winterstorytime2016.pdf",
+    "sha256": "ae55af4c728954f4f0c24158347ba27e33aa01c52222d5c03e9b3344c4917979",
+    "size": 683017,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Childrens/wrinkle%20in%20time%20book%20bash%20flyer.pdf",
+    "local_path": "web/pdf/Childrens/wrinkle in time book bash flyer.pdf",
+    "sha256": "a907e80dc090e4d0853d97157ee79e258b65d121708b69133ea9e0526f9002ea",
+    "size": 1100349,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Comedy_Tunnel_Gibbs.pdf",
+    "local_path": "web/pdf/Comedy_Tunnel_Gibbs.pdf",
+    "sha256": "4540670f88e8dcee9d8dfd72bac7bd76f10a60bc91abd8b0e46356cf1e000a03",
+    "size": 372187,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Computer_Access_Policy.pdf",
+    "local_path": "web/pdf/Computer_Access_Policy.pdf",
+    "sha256": "c35ce05cc7457b7796b4caee27d2e4db196a1761123ac03da5a06963b709ea6c",
+    "size": 228992,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Easter18.pdf",
+    "local_path": "web/pdf/Easter18.pdf",
+    "sha256": "4a5c10c5991d78b9b6fb091b9de7ea923eb310d326fd1cdc3195b4fe42b75b12",
+    "size": 445099,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/FOL_North.pdf",
+    "local_path": "web/pdf/FOL_North.pdf",
+    "sha256": "0336d3d47156b98b99e781f3add621ba54e5d11e3ac49765018403ba0d513cf9",
+    "size": 263737,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/FOL_South.pdf",
+    "local_path": "web/pdf/FOL_South.pdf",
+    "sha256": "1a062305e653911591f3c7e7ebbf51f142937f5dbf66bfc3716734fe77070402",
+    "size": 54760,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Food%20For%20Fines%202015.pdf",
+    "local_path": "web/pdf/Food For Fines 2015.pdf",
+    "sha256": "17d95377e50c0b25c4bcdbb49161f1321ebb7d3cb7e7a6ce32a27e4b95a5a585",
+    "size": 187252,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Friends%20Aug%202013%20Issue%20FINAL.pdf",
+    "local_path": "web/pdf/Friends Aug 2013 Issue FINAL.pdf",
+    "sha256": "4c022ac80560173f02eb4817d8b4f6d5e7528a993f50beb6a6437d93a3837c7b",
+    "size": 240811,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Friends%20Jan-Feb%202015%20FINAL%202.pdf",
+    "local_path": "web/pdf/Friends Jan-Feb 2015 FINAL 2.pdf",
+    "sha256": "a6847808e725a7f79bb8e3a5768701c64f3684a7dcd4ff172a79c837906dede1",
+    "size": 2457088,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Friends%20May%202015%20FINAL.pdf",
+    "local_path": "web/pdf/Friends May 2015 FINAL.pdf",
+    "sha256": "ce109d9fd39df333394812cf9c789c6d33da7d47e3cfe8a2358fcb1210712a7f",
+    "size": 2396522,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Friends%20Nov-Dec%202014%20Final.pdf",
+    "local_path": "web/pdf/Friends Nov-Dec 2014 Final.pdf",
+    "sha256": "d18597414c50f99f4021db29256a4ca49f3ec5b84516ca2c2ee2c54b0d3986ee",
+    "size": 2513016,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Halloween1.pdf",
+    "local_path": "web/pdf/Halloween1.pdf",
+    "sha256": "5b24349513d385fb682bf179e16e6e92ffd2de1b6d4e30808eb33bc3aebc348e",
+    "size": 596470,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/HolidayHours2016.17.pdf",
+    "local_path": "web/pdf/HolidayHours2016.17.pdf",
+    "sha256": "c219cfe62eca89798e7502fa866e3b4dcdd3ae62b6919eb6cd7dc347897acb51",
+    "size": 216911,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Hurricane%20Irma.pdf",
+    "local_path": "web/pdf/Hurricane Irma.pdf",
+    "sha256": "602b8e127bc45df92c5ab477d8eba76d340dead098eac56d9e753bfddae3a3c8",
+    "size": 298438,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/HurricaneMatthew.pdf",
+    "local_path": "web/pdf/HurricaneMatthew.pdf",
+    "sha256": "50799df53408033eca2f73d424b01d0e7d9fcb4e6d72f26aa91fc1c72b012c3a",
+    "size": 245171,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/JohnStorms.pdf",
+    "local_path": "web/pdf/JohnStorms.pdf",
+    "sha256": "5d3e0319be896bec4858f7a4069fe93bddf97b4fce7eadabfa76fadef1935b52",
+    "size": 2319771,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Johnson/2017%20Bee%20Study%20and%20Rules%20Booklet%20Grades%205%20and%206.pdf",
+    "local_path": "web/pdf/Johnson/2017 Bee Study and Rules Booklet Grades 5 and 6.pdf",
+    "sha256": "2c718b6c194fc9329582946d30af4cffd998a94be43e6fc4670f1f88dfc4f1cd",
+    "size": 862928,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Johnson/2017%20Bee%20Study%20and%20Rules%20Booklet%20grades%203%20and%204.pdf",
+    "local_path": "web/pdf/Johnson/2017 Bee Study and Rules Booklet grades 3 and 4.pdf",
+    "sha256": "c2fbbb81519476a6c921212f4fff668996eea65990601c89312dc6384785bd7f",
+    "size": 825655,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Johnson/2017%20bee%20study%20and%20rules%20booklet%20grades%201%20and%202.pdf",
+    "local_path": "web/pdf/Johnson/2017 bee study and rules booklet grades 1 and 2.pdf",
+    "sha256": "2aa878a4e2a3d5a0cbff1727b62c41723a6c2e1926f5e7cecb97cacd8a73949a",
+    "size": 756425,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Johnson/2018%20Bee%20Study%20and%20Rules%20Booklet%20Grades%205%20and%206.pdf",
+    "local_path": "web/pdf/Johnson/2018 Bee Study and Rules Booklet Grades 5 and 6.pdf",
+    "sha256": "2ed7f0f5b29d83659ba919aa12c538606b63c40249275ea38d3516202b7474d4",
+    "size": 1033831,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Johnson/2018%20Bee%20Study%20and%20Rules%20Booklet%20grades%201%20and%202.pdf",
+    "local_path": "web/pdf/Johnson/2018 Bee Study and Rules Booklet grades 1 and 2.pdf",
+    "sha256": "59fa716f0c82f9136488ecd3241578d26f043c235d1fe8e0e4597da00c04a242",
+    "size": 963835,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Johnson/2018%20Bee%20Study%20and%20Rules%20Booklet%20grades%203%20and%204.pdf",
+    "local_path": "web/pdf/Johnson/2018 Bee Study and Rules Booklet grades 3 and 4.pdf",
+    "sha256": "6a26eee183521829bd69352a409976d54524adf147c66b5223bfbc4282a17f48",
+    "size": 1015465,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Johnson/2018%20Bees%20info.pdf",
+    "local_path": "web/pdf/Johnson/2018 Bees info.pdf",
+    "sha256": "574ff48520f1ea16db7774c83a0f69f691d3fd2f2e7d4522d2c7122530e0ea02",
+    "size": 468388,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Johnson/JCL%20Girls%20Who%20Code%202018%20rev%20mmm.pdf",
+    "local_path": "web/pdf/Johnson/JCL Girls Who Code 2018 rev mmm.pdf",
+    "sha256": "48fab46b5dcb5e1cdb51800a1dc649bf5aacceddc97d041e4a58159abf1f4dcd",
+    "size": 457173,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Johnson/JCL%20Girls%20Who%20Code%20Fall%202018.pdf",
+    "local_path": "web/pdf/Johnson/JCL Girls Who Code Fall 2018.pdf",
+    "sha256": "d074bdb66ebcbd742eca61d29d1b99200d0cb24729b9c61626c50e13c8a6637c",
+    "size": 451471,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Johnson/Johnson%20Closure%20for%20Repaving.pdf",
+    "local_path": "web/pdf/Johnson/Johnson Closure for Repaving.pdf",
+    "sha256": "1790f4a7cc3e597a1ae923d7f2b5fde59957d2880ba4fb1e0792b271179ab011",
+    "size": 271818,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Johnson/Revisiting%20the%20Founding%20Era%20teen.pdf",
+    "local_path": "web/pdf/Johnson/Revisiting the Founding Era teen.pdf",
+    "sha256": "120e2f6904e315290a7f9d5afc48096a627ade07774560485d70bb87aba6f6a7",
+    "size": 1247256,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Johnson/Selma2017.pdf",
+    "local_path": "web/pdf/Johnson/Selma2017.pdf",
+    "sha256": "819362d0a8eb585363f155d23f94e597c16ef21a6d1244b13efb516fa00e0228",
+    "size": 253454,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Johnson/Timbuktu%20School%20of%20African%20American%20History%20rev.pdf",
+    "local_path": "web/pdf/Johnson/Timbuktu School of African American History rev.pdf",
+    "sha256": "305cbedb3bfb378160d31961444efb4c3979508326ee186bc5045a3d62e8216b",
+    "size": 606108,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Johnson/jbveronicajames.pdf",
+    "local_path": "web/pdf/Johnson/jbveronicajames.pdf",
+    "sha256": "3c64061c78972f5d9109edcd2b62b4a9be0078bfe887559d767e4aad78ea844f",
+    "size": 526472,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/July%204%202019.pdf",
+    "local_path": "web/pdf/July 4 2019.pdf",
+    "sha256": "6bcc0c59f453633e592fc37e9362e60a2dbef952b2bf969936fe5797b4c5de89",
+    "size": 240926,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/July%204%20holiday.pdf",
+    "local_path": "web/pdf/July 4 holiday.pdf",
+    "sha256": "6b36924fecec458d4359a41135a8bcce7a28968dc21bd43d94d76e610fe23d0c",
+    "size": 299163,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Labor%20Day%202018.pdf",
+    "local_path": "web/pdf/Labor Day 2018.pdf",
+    "sha256": "11ae5dad1feb34d7fb71484a6103946cf290018edcbb2f1d3245d275bde9d3b7",
+    "size": 669903,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/LaborDay2019.pdf",
+    "local_path": "web/pdf/LaborDay2019.pdf",
+    "sha256": "76146bef83bec44b8547cf45a3d2a86cba60ec032bb84bf735c5677e93578d7e",
+    "size": 479640,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/MLK%20Jr%20Day.pdf",
+    "local_path": "web/pdf/MLK Jr Day.pdf",
+    "sha256": "57de322b21c70a61e03d6a1045ef5f60b0d7c416d7d98b222319582914db3b7e",
+    "size": 448030,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/MLK2019.pdf",
+    "local_path": "web/pdf/MLK2019.pdf",
+    "sha256": "19be012cbc0c6b1a704a4b7964f4988d53c0c103de8fecc094374dcec005e330",
+    "size": 510732,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Macmillan%20Publishing%20changes%20for%20website.pdf",
+    "local_path": "web/pdf/Macmillan Publishing changes for website.pdf",
+    "sha256": "4d1150e92d0c7b069eb24585c3a354cd46b8d01b77dab8bdd77a286b5e7b8108",
+    "size": 99615,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Main%20Library%20anniversary.pdf",
+    "local_path": "web/pdf/Main Library anniversary.pdf",
+    "sha256": "8458ea802477f84ebe5d2a59ef2feee7ee900beff261d15324018b21e2fb56ed",
+    "size": 322233,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Main/2018%20AARP%20VITA%20Tax%20Schedule.pdf",
+    "local_path": "web/pdf/Main/2018 AARP VITA Tax Schedule.pdf",
+    "sha256": "968a93f4132abdf70fde53aedd01aa3e668379acc5a85394c463c4c1d255172c",
+    "size": 198367,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Main/Closure%20for%20FY20%20Budget%20Open%20House.pdf",
+    "local_path": "web/pdf/Main/Closure for FY20 Budget Open House.pdf",
+    "sha256": "da05b78f25ce4f95b50f84a0730faa28f12947f90cfe1acf78d9290e2b8f6f5f",
+    "size": 238877,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Main/Easter%202017.pdf",
+    "local_path": "web/pdf/Main/Easter 2017.pdf",
+    "sha256": "cbe9b003a9eacbd9cae13d78bc093b9a0d68e1ddd9989989e36b92d110dd37e0",
+    "size": 442040,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Main/Easter2019.pdf",
+    "local_path": "web/pdf/Main/Easter2019.pdf",
+    "sha256": "6305b5548c99703c7e97bbb8871340b8252b76c926744992c4d3f32867c29cec",
+    "size": 275649,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Main/FOML%20Membership%20form%20%206-17.pdf",
+    "local_path": "web/pdf/Main/FOML Membership form  6-17.pdf",
+    "sha256": "7fdb47153f3a7fd5be5022f16094921ee9ec0c73b437cf4ed16b9000126188fd",
+    "size": 248328,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Main/Ghostbusters%20Flyer%202015.pdf",
+    "local_path": "web/pdf/Main/Ghostbusters Flyer 2015.pdf",
+    "sha256": "b81d7122ffb0d07f5633c434bc4e4563eca734bf714b8f079c25d58c21c9ce70",
+    "size": 887492,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Main/International%20game%20day%202016.pdf",
+    "local_path": "web/pdf/Main/International game day 2016.pdf",
+    "sha256": "7ddf21ccaab82793c894b33a493778ac9a9a35c4c6e79e9aba9553dc42c03320",
+    "size": 302684,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Main/Medicare%202015.pdf",
+    "local_path": "web/pdf/Main/Medicare 2015.pdf",
+    "sha256": "66b5e6f106d7675b775568ca786c635ec830e65fbe9f1bbcb43b8c7a17c0da90",
+    "size": 809751,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Main/PokemonLeagueFlyer.pdf",
+    "local_path": "web/pdf/Main/PokemonLeagueFlyer.pdf",
+    "sha256": "7517f84634e4cd3a648bfa534de702b077a5e7a8fadb1947f0d916f4503b0a31",
+    "size": 423448,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Main/Revisiting%20the%20Founding%20Era%20adult%20v2.pdf",
+    "local_path": "web/pdf/Main/Revisiting the Founding Era adult v2.pdf",
+    "sha256": "4946f8a1382ebc7c1a054b4462b74a3f35f3dffd6b51eb243fb03b23ad4fbee8",
+    "size": 580206,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Main/SBE%20computer%20flyer%20updated.pdf",
+    "local_path": "web/pdf/Main/SBE computer flyer updated.pdf",
+    "sha256": "a2130ecc5c411abc5249de438ef907b558926306aec63e76d91cb233bdda15df",
+    "size": 745124,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Main/SHINE%20new%20to%20medicare.pdf",
+    "local_path": "web/pdf/Main/SHINE new to medicare.pdf",
+    "sha256": "89d82e9547b3ca0f9f2e462b6c9fab7632a51aa152da5827a5427afe307c1ad6",
+    "size": 706086,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Main/ancestry2015poster.pdf",
+    "local_path": "web/pdf/Main/ancestry2015poster.pdf",
+    "sha256": "aa9b4e35ca52088b085ce20e4b6e693f6ea9d03b2787987e88d57423c68a8115",
+    "size": 830934,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Main/lgbtbookclub.pdf",
+    "local_path": "web/pdf/Main/lgbtbookclub.pdf",
+    "sha256": "b6d8c8e883308b0b6c3d40fbd39c31dba9282e58ab1909c3346b662cb41366b4",
+    "size": 469887,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Main/mainclosed01222018.pdf",
+    "local_path": "web/pdf/Main/mainclosed01222018.pdf",
+    "sha256": "77b35f66d0e4d11a869bd5a50f421949ea4c267e2951f244125784c1185d64e4",
+    "size": 304824,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Main/printerdownnorth.pdf",
+    "local_path": "web/pdf/Main/printerdownnorth.pdf",
+    "sha256": "e671125cbb996ccbfd4f5d15329a672f0626da249a9be11eee84be7ce8bd4ffb",
+    "size": 449869,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Main/shatteredskyposter.pdf",
+    "local_path": "web/pdf/Main/shatteredskyposter.pdf",
+    "sha256": "9bf551775425fbf171c5f39533ebc6b1de192d44429952ee9bd6690af822d46d",
+    "size": 789284,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Main/stuffthebin2015.pdf",
+    "local_path": "web/pdf/Main/stuffthebin2015.pdf",
+    "sha256": "7d86fb48fb5fb888e1a96f5e4b7539354f8de6130ded03f578b8703499037d46",
+    "size": 4401337,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Main/stuffthebus2015.pdf",
+    "local_path": "web/pdf/Main/stuffthebus2015.pdf",
+    "sha256": "144ab68f2fc61635992fab5179662c3578f4e1b04f7756afdf3963ec5621c852",
+    "size": 3250989,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Main/swrd17.pdf",
+    "local_path": "web/pdf/Main/swrd17.pdf",
+    "sha256": "2420ceadc48c157c5be7ed7293f75543fc55f80a8ad21cac3d09c51b4d7a57b3",
+    "size": 740462,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Memorial%20Day%202017.pdf",
+    "local_path": "web/pdf/Memorial Day 2017.pdf",
+    "sha256": "a09d9fcc82975656083290201b719a30872a81638dc10963111f17161ee602e1",
+    "size": 304503,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/MemorialDay2019.pdf",
+    "local_path": "web/pdf/MemorialDay2019.pdf",
+    "sha256": "3f4c836074de2c46f655ed85cca5cfcd0bce825b62463e76f2accb57fdcaab5a",
+    "size": 233461,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/MikaStatement.pdf",
+    "local_path": "web/pdf/MikaStatement.pdf",
+    "sha256": "ce9244043d84085aed4ba1217e4758f2fe317a843787a909c3cd11d926654e33",
+    "size": 22835,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Mirror%20Lake/Mirror%20Lake%20Closure%20for%20Repaving.pdf",
+    "local_path": "web/pdf/Mirror Lake/Mirror Lake Closure for Repaving.pdf",
+    "sha256": "61ee6fdf7165e32ccb69a253702817ae3a51e29e4d75f322d6aedf2b7bc05d7a",
+    "size": 271807,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Mirror%20Lake/MirrorLakeKAWPEEPRevised.pdf",
+    "local_path": "web/pdf/Mirror Lake/MirrorLakeKAWPEEPRevised.pdf",
+    "sha256": "2f9b0b105f198276d50ce32698eeb453d54e8ba8d05ffcf1401fdf53a3ee1976",
+    "size": 552133,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Mirror%20Lake/NEW%20hours%20sign%20March%202019.pdf",
+    "local_path": "web/pdf/Mirror Lake/NEW hours sign March 2019.pdf",
+    "sha256": "f87f443e75f1b4775cd2735dc6dd26b800618f689e34525467b6ded64ffd4b0d",
+    "size": 271507,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/North/PDF%20Friends%20book%20sale%20Dec%202017.pdf",
+    "local_path": "web/pdf/North/PDF Friends book sale Dec 2017.pdf",
+    "sha256": "cdde083eb56398a6d7a56aaef50e8b12a2f435255443e26120f9328fbf8df50c",
+    "size": 488728,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/North/PDF%20Music%20in%20the%20stacks%202017.pdf",
+    "local_path": "web/pdf/North/PDF Music in the stacks 2017.pdf",
+    "sha256": "568bfcc9e3493a4d37075eabfa243c47ac9e2b51e81b2cdb7ace64378b85b597",
+    "size": 526860,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/November_Gibbs.pdf",
+    "local_path": "web/pdf/November_Gibbs.pdf",
+    "sha256": "4dfe72ccf48756c926be694216c17a0e29e0a9911411dcb066e02a37d1016fdb",
+    "size": 576157,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/PPLC%20Staff%20Development%20Day.pdf",
+    "local_path": "web/pdf/PPLC Staff Development Day.pdf",
+    "sha256": "f5882dcbd8c5020c331fcdeadf363f85b0300de77e97a8c2ba850abc326a66ee",
+    "size": 315706,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Partial%20Library%20Closure%20-%20Inclement%20Weather.pdf",
+    "local_path": "web/pdf/Partial Library Closure - Inclement Weather.pdf",
+    "sha256": "d7b913d88965a0eae4af70435ce4d08ed7f7075f26455a55dc5433e699d82fab",
+    "size": 299703,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Policy%20for%20Library%20Meeting%20Rooms%20-%202009-05-08.pdf",
+    "local_path": "web/pdf/Policy for Library Meeting Rooms - 2009-05-08.pdf",
+    "sha256": "66a925dbc6c20ebc383790a9486efecad78a4e8f13fb08efb4f82de60313f12b",
+    "size": 90830,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Presidents%20Day.pdf",
+    "local_path": "web/pdf/Presidents Day.pdf",
+    "sha256": "82c2e8d445145511f5d3e91014fbfbf90d2263aad689971c42032e6e24134f83",
+    "size": 295910,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/PrinterOnSupportedFileFormats.pdf",
+    "local_path": "web/pdf/PrinterOnSupportedFileFormats.pdf",
+    "sha256": "9adc46d25b5d415f44b204b3d110726a2bf6af0096c85b794052227322793688",
+    "size": 107168,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Printerdown.pdf",
+    "local_path": "web/pdf/Printerdown.pdf",
+    "sha256": "7010a5ab5d2f11abe5a1d73bc97ada30c71e9a60a50da34cfae04d374207b930",
+    "size": 503657,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Printerdown2018%28main%29.pdf",
+    "local_path": "web/pdf/Printerdown2018(main).pdf",
+    "sha256": "605eed39c75c161669341cd18d1e92a92d0693615cbce54a9b7eee0c557fec87",
+    "size": 503326,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Read%20for%20Rec%20Poster.pdf",
+    "local_path": "web/pdf/Read for Rec Poster.pdf",
+    "sha256": "3b63bc6d6e1c905b41f81b6a60ec98137e04c5e1868dc84d4f3db3c6f73c106f",
+    "size": 160840,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Reciprocal-Borrowing-Participating-Libraries.pdf",
+    "local_path": "web/pdf/Reciprocal-Borrowing-Participating-Libraries.pdf",
+    "sha256": "e595cd29e6c4a23a69b65d2bd1e91153389f2619f868f8b5817cba7bdfdfdd1a",
+    "size": 73045,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/SSYRA%202013.pdf",
+    "local_path": "web/pdf/SSYRA 2013.pdf",
+    "sha256": "127366611d4fc9dbef1357fae79528b3461e4c2073959a91faa01183a5641a22",
+    "size": 145530,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/SSYRA%202014%20elem.pdf",
+    "local_path": "web/pdf/SSYRA 2014 elem.pdf",
+    "sha256": "dbdaa0f4fec2954f3d88dd42e95006b5bf9385eeae0de012eea1c6578cf90636",
+    "size": 73873,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/SSYRA_2014%20middle.pdf",
+    "local_path": "web/pdf/SSYRA_2014 middle.pdf",
+    "sha256": "a1f37a41198b8b4216af2d62c9517ed8ad78160df71d249812ac63190d7bd0e1",
+    "size": 6837,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/SantaVisits2018.pdf",
+    "local_path": "web/pdf/SantaVisits2018.pdf",
+    "sha256": "6ba25fd0a333adb5fa9d05fb35ed714a1c9dc7a608055f2f49234751ae681161",
+    "size": 435316,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Serials%20master%20list%2003-2019.pdf",
+    "local_path": "web/pdf/Serials master list 03-2019.pdf",
+    "sha256": "c407672e8f7893a4ce54d8502191af05d43af7f4b3ac6447f83a04d6a7249f43",
+    "size": 306134,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/South/Library%20Flyer%20Sept-Oct%20%202016%20%20Empath.pdf",
+    "local_path": "web/pdf/South/Library Flyer Sept-Oct  2016  Empath.pdf",
+    "sha256": "78b8a89d812d9cc608cfc431ec6020f425e7a4e56a109882c8b07eb193c0bef6",
+    "size": 346045,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/South/SHINE%202016%20South%20Community%20Library%20%281%29.pdf",
+    "local_path": "web/pdf/South/SHINE 2016 South Community Library (1).pdf",
+    "sha256": "e1dcf5a23c3408b75055c83f25774ec838d53c2b1605c263add17699936db510",
+    "size": 339569,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/South/South%20Closure%20for%20water%20repair.pdf",
+    "local_path": "web/pdf/South/South Closure for water repair.pdf",
+    "sha256": "59e9e05e1fc133f62e918dd708bb25d83cdfef9bb99c1147c6c90560e42968aa",
+    "size": 331946,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/South/dsawyer_flier_10.18.16%20%281%29.pdf",
+    "local_path": "web/pdf/South/dsawyer_flier_10.18.16 (1).pdf",
+    "sha256": "cb6fcedd3ccc498bd210eb8c66ce533d5da94de1458b8f2940fbfd547ec65b2e",
+    "size": 576956,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/South/knitting%20flyer.pdf",
+    "local_path": "web/pdf/South/knitting flyer.pdf",
+    "sha256": "55064b67eb32283c2d5f9a87fcbe31a9dfe3965b1357569d0fe61191016976e2",
+    "size": 1250654,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/South/sp_library_diabetes_final_8.5X11%20%282%29.pdf",
+    "local_path": "web/pdf/South/sp_library_diabetes_final_8.5X11 (2).pdf",
+    "sha256": "a77e3a3c9a6f9ed3a1b11fb3369e705bb84a1f810f89d44a4ec68dc1235b49ea",
+    "size": 220095,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/St.%20Petersburg%20bibliography.pdf",
+    "local_path": "web/pdf/St. Petersburg bibliography.pdf",
+    "sha256": "5941f6c4a35c1ed688800a2b88d62fd2de494c197356b778f7836fe7d9a6dfe7",
+    "size": 291588,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Statement%20on%20President%20Barack%20Hussein%20Obama%20Community%20Library%20-%20MSN%2020180219.pdf",
+    "local_path": "web/pdf/Statement on President Barack Hussein Obama Community Library - MSN 20180219.pdf",
+    "sha256": "6871134dbaad297f1b007b7d81986cc80c565bbad682e285b107062b88838e81",
+    "size": 150968,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Sunshine%20State%202012-13%20gr%206-8.pdf",
+    "local_path": "web/pdf/Sunshine State 2012-13 gr 6-8.pdf",
+    "sha256": "c8ac90ad3b0110596abd34526b0262b8bdc3462c4d25cf6095b909e6c8af68ba",
+    "size": 226409,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Teen_Halloween.pdf",
+    "local_path": "web/pdf/Teen_Halloween.pdf",
+    "sha256": "34ffeceb70fbbf33d0045821a546e194235c3464635844b6b61e3110c463252a",
+    "size": 478485,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Teens/GameLIBRARY.pdf",
+    "local_path": "web/pdf/Teens/GameLIBRARY.pdf",
+    "sha256": "f3ad8e9cce420b6dead630806df77ecc25fd526f09b4e0f4800a6772406bbee0",
+    "size": 1036657,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Teens/Library%20Newsletter%206-12%20-%208%205x11_FINAL05.pdf",
+    "local_path": "web/pdf/Teens/Library Newsletter 6-12 - 8 5x11_FINAL05.pdf",
+    "sha256": "c84f5a1806a1d243bc07ec155abffa1d1d43365c3a160ab491ecbd086f85b1b7",
+    "size": 2659686,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Teens/Mayors%20Challenge%206-8%20-%208%205x11%20insert_Combined%20F.pdf",
+    "local_path": "web/pdf/Teens/Mayors Challenge 6-8 - 8 5x11 insert_Combined F.pdf",
+    "sha256": "079f3a3d0cbb50de6081ce2451a8a7a732e9908331acda2ee48ee21bcaf7e646",
+    "size": 817025,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Teens/Mayors%20Challenge%209-12%20-%208%205x11%20insert_Combined%20F.pdf",
+    "local_path": "web/pdf/Teens/Mayors Challenge 9-12 - 8 5x11 insert_Combined F.pdf",
+    "sha256": "51c49ea77dfb64ac479577e9b361c6c600d3d42e52638497bd78f7629a6fe478",
+    "size": 671345,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Teens/Teen%20Summer%20Flyer%202017.pdf",
+    "local_path": "web/pdf/Teens/Teen Summer Flyer 2017.pdf",
+    "sha256": "ad811a1661c51e8e80a228d47645410b1554e176a1f5c4d8eea63470f884a2f5",
+    "size": 7625897,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Teens/Teen%20game%202016%20Final.pdf",
+    "local_path": "web/pdf/Teens/Teen game 2016 Final.pdf",
+    "sha256": "e5a11f7fb08271b7c2059ddedfb21cbe875c58dd0e18411c5aba16b463a0feb2",
+    "size": 665269,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Teens/TeenGaming2019-2020FINAL.pdf",
+    "local_path": "web/pdf/Teens/TeenGaming2019-2020FINAL.pdf",
+    "sha256": "a2c195e14e3d713640263d9cdb3c4a9f6142b75492e2a532632a7eaade1a4437",
+    "size": 593114,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Teens/TeenReadWeek2018.pdf",
+    "local_path": "web/pdf/Teens/TeenReadWeek2018.pdf",
+    "sha256": "221f7efca8cdfb3ab205f11366422439b6091ddd209e6bbe082fbc0a5832f97d",
+    "size": 596308,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Teens/WerewolfInvasion2019.pdf",
+    "local_path": "web/pdf/Teens/WerewolfInvasion2019.pdf",
+    "sha256": "81829af0ff07e8df7a48058660e835dcff94d2365c3dbaeb59b9b83f1fd32dfd",
+    "size": 425189,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Teens/anime%20poster2.pdf",
+    "local_path": "web/pdf/Teens/anime poster2.pdf",
+    "sha256": "2cc1418fe95277900e91dcbf678202d1d384b0aef241b284a92c2dfcd2a04170",
+    "size": 798814,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Teens/creepypastaflyer.pdf",
+    "local_path": "web/pdf/Teens/creepypastaflyer.pdf",
+    "sha256": "a9c8d8c7f0d18792690902b50ef48aec896a1668e0babf951d7f57d9b2d81e0b",
+    "size": 428002,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Teens/ftr_2018-2019_annotated_list.pdf",
+    "local_path": "web/pdf/Teens/ftr_2018-2019_annotated_list.pdf",
+    "sha256": "f963cdc0929e3baeb58924f4d39c878d79b1b7000f53d60b1f0b883873d06419",
+    "size": 1106828,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Teens/ftr_2019-2020_annotated_list_.pdf",
+    "local_path": "web/pdf/Teens/ftr_2019-2020_annotated_list_.pdf",
+    "sha256": "59a93986ef05396dec954d38a0b2ba12a24d79e8e2c789770fb0601a01ba88f9",
+    "size": 1961690,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Teens/summer2018teens.pdf",
+    "local_path": "web/pdf/Teens/summer2018teens.pdf",
+    "sha256": "c220106ffed392272d626837b65f558184e29b4536f621f39a680cb3f68979cc",
+    "size": 2533837,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Teens/ttgn2017.pdf",
+    "local_path": "web/pdf/Teens/ttgn2017.pdf",
+    "sha256": "8432b1bd76810f75a4d02c5db6cc31bdb4da95ccd467cc9d1b49573d3f74e51f",
+    "size": 516597,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Thanksgiving%20Holiday%20Hours.pdf",
+    "local_path": "web/pdf/Thanksgiving Holiday Hours.pdf",
+    "sha256": "1cf7a9ea87ab14786e1660b1606d6c4e91cbcc3aa4c6e63824effc6e424291e8",
+    "size": 294856,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Thanksgiving2016.pdf",
+    "local_path": "web/pdf/Thanksgiving2016.pdf",
+    "sha256": "7e0c2791572ab73c75d5c928129b54c1681cc080f97249928f5f4aa04f1f0ff3",
+    "size": 363270,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Turkey%20for%20Thanksgiving%20%20Puppet%20Show%202014%204xy4.pdf",
+    "local_path": "web/pdf/Turkey for Thanksgiving  Puppet Show 2014 4xy4.pdf",
+    "sha256": "44b1dd6bf90a72d88f3e195ff0eacb18b0ddc99bed2ed4d3f307768a5b6d15de",
+    "size": 246499,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Veterans%20Day%202014.pdf",
+    "local_path": "web/pdf/Veterans Day 2014.pdf",
+    "sha256": "220d4a0d2510dc85a0b58be18c68b17f4ed471c2e98f925cc5b6318e27612287",
+    "size": 214412,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Veterans%20Day%202017.pdf",
+    "local_path": "web/pdf/Veterans Day 2017.pdf",
+    "sha256": "19ff68bfef053fe2077e86f27ee30ff5739016ff6498d2333398fd396461152c",
+    "size": 447323,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Veterans%20Day%202019.pdf",
+    "local_path": "web/pdf/Veterans Day 2019.pdf",
+    "sha256": "df4cb9d13d3103a5041d60c290b5f39129f59e96f98a04bd4f47869299d4a03a",
+    "size": 280230,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/VeteransDay2018.pdf",
+    "local_path": "web/pdf/VeteransDay2018.pdf",
+    "sha256": "e6515185600e4a537a9816e8b490ba407e6e9c63ce26187fb2708ce2bcfb1005",
+    "size": 448549,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Web.Borrower.Services.10.16.pdf",
+    "local_path": "web/pdf/Web.Borrower.Services.10.16.pdf",
+    "sha256": "3339b39c666d2154a70d31ab61bc16858a812a9aa4fc0cce0a50e726efa8771d",
+    "size": 280891,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Web.Borrower.Services.11.17.pdf",
+    "local_path": "web/pdf/Web.Borrower.Services.11.17.pdf",
+    "sha256": "076499e64ee37f8621ac53d1734fdff67886b769996caac2c08ccc0d0099896f",
+    "size": 280875,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Web.Borrower.Services.2.17.pdf",
+    "local_path": "web/pdf/Web.Borrower.Services.2.17.pdf",
+    "sha256": "c9765ef68162fee154ac5c5f4600773e0587c7a0889410026bee05cf98c1a160",
+    "size": 280752,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Web.Borrower.Services.5.17.pdf",
+    "local_path": "web/pdf/Web.Borrower.Services.5.17.pdf",
+    "sha256": "97e9385187300d4dda7f8d09d46f160bb9aefaf54e39c3b5232d3af2fc296aec",
+    "size": 280757,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Web.Borrower.Services.7.16.pdf",
+    "local_path": "web/pdf/Web.Borrower.Services.7.16.pdf",
+    "sha256": "e11555f0613941f059900df08093f0a352133158eace74df434805df589eb9f0",
+    "size": 278320,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/West/Bookcaneers.pdf",
+    "local_path": "web/pdf/West/Bookcaneers.pdf",
+    "sha256": "6ee3e1a1288ba30afafbb539118ae3d73b2cef11fe2bb7e3cf04e0af6ed120cd",
+    "size": 597941,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/West/Magical%20Springs.pdf",
+    "local_path": "web/pdf/West/Magical Springs.pdf",
+    "sha256": "a7db93f86e00d6dbe0a7c68649f3cbbbd8b38fd590fb898c9e34d71b278fa040",
+    "size": 726520,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/West/Nutrition.pdf",
+    "local_path": "web/pdf/West/Nutrition.pdf",
+    "sha256": "4215c2128889f2ec03f9a65052daab83398f8ba4acc45669be9a72acaf534bbc",
+    "size": 210716,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/West/Screenagers.pdf",
+    "local_path": "web/pdf/West/Screenagers.pdf",
+    "sha256": "afa09c36bf8608e5e2d0ba5f0a72c61d8ef630af3fe3bbec0b094df28f695cb2",
+    "size": 346538,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/West/WCL%20Winter%20holiday%20hours%202018.pdf",
+    "local_path": "web/pdf/West/WCL Winter holiday hours 2018.pdf",
+    "sha256": "788655f5429b1c53cb224e2fa8ce2bd6e90d94baea19840f68dc21e477c30f7f",
+    "size": 232120,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/West/West%20early%20closure.pdf",
+    "local_path": "web/pdf/West/West early closure.pdf",
+    "sha256": "e10c4d61096a101729249707e0c6c3269e35fb1f184791269450b3486e8a47df",
+    "size": 331806,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/West/White%20Bus.pdf",
+    "local_path": "web/pdf/West/White Bus.pdf",
+    "sha256": "5c5580ec2bb5eaa9ece6e8155928403a5aa030afdbe3704499ec04b8cf70be5b",
+    "size": 417027,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/West/Yoga2.pdf",
+    "local_path": "web/pdf/West/Yoga2.pdf",
+    "sha256": "09a23f6bd29a7c3d6b85308bee88846092d2cfad24214aa520637177eb9898f1",
+    "size": 278083,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/West/celticstories2016.pdf",
+    "local_path": "web/pdf/West/celticstories2016.pdf",
+    "sha256": "76120497c1a442cca34d9787fe5b272a22f0773e45ae2b4afd99c790b33eebf3",
+    "size": 637908,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/West/movienight2016.pdf",
+    "local_path": "web/pdf/West/movienight2016.pdf",
+    "sha256": "8f6b0c97480d4a7c4442795cb1eae52e4408b1786b1acacc36f8bf7eacae3ee7",
+    "size": 457400,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/West/westspringbreak2016.pdf",
+    "local_path": "web/pdf/West/westspringbreak2016.pdf",
+    "sha256": "ca2984563236203f25dd1d5f3d2007637701d213f561d22d9ac2ae3efd53bcd7",
+    "size": 198832,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/Winter%20holidays.pdf",
+    "local_path": "web/pdf/Winter holidays.pdf",
+    "sha256": "70edf783c0e7b52378901649e61abd8281d8237c752320a3deebe388b5fd09f4",
+    "size": 592362,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/cancer.pdf",
+    "local_path": "web/pdf/cancer.pdf",
+    "sha256": "e9ad14966617972802a70e72590aece515d2df5a2347d7d1269b10cc5766facd",
+    "size": 341130,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/costumingflyer.pdf",
+    "local_path": "web/pdf/costumingflyer.pdf",
+    "sha256": "3e06242fccb9aae8d1d933284fc46cd5de97677207e7c615f97d962ad0d4feba",
+    "size": 1532013,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/dar%20poster.pdf",
+    "local_path": "web/pdf/dar poster.pdf",
+    "sha256": "783cb2582125a50c53076122a426cd7ce80d85fa844d743a5839cd29bfb21866",
+    "size": 655261,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/databases%20for%20teen.pdf",
+    "local_path": "web/pdf/databases for teen.pdf",
+    "sha256": "ee8476062df2ed6f03a41be3d46f9c1609c30af60be4cde702e7b4466c1c1e21",
+    "size": 633031,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/dorsey_1.pdf",
+    "local_path": "web/pdf/dorsey_1.pdf",
+    "sha256": "6a98471fd85c307f1e7e0936bb905b2f49e5ef73e6ce7c2a1679daaedb2f5c26",
+    "size": 383256,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/easter2015.pdf",
+    "local_path": "web/pdf/easter2015.pdf",
+    "sha256": "90b9af545768a3e995db375a3c73248ef37894fbd8cc55a52465d986aa7843cf",
+    "size": 411546,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/fall%20prevention%20rev.pdf",
+    "local_path": "web/pdf/fall prevention rev.pdf",
+    "sha256": "203a38a773e28003b545f976cac725cdc13891bb21d61ddb2779b1e5108ba661",
+    "size": 318642,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/financialwellnessworkshops.pdf",
+    "local_path": "web/pdf/financialwellnessworkshops.pdf",
+    "sha256": "9e0bfd37d4fb46196341518b3cdf8bca4bc45199ae72279792403a1dfde4d21f",
+    "size": 390685,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/fol_johnson.pdf",
+    "local_path": "web/pdf/fol_johnson.pdf",
+    "sha256": "19fe686e6ee2afca11adc41addd514fa9b59ef8796f9434a845f020e8f83d1f3",
+    "size": 139012,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/friends%20mar-april%202015final.pdf",
+    "local_path": "web/pdf/friends mar-april 2015final.pdf",
+    "sha256": "2afe259ec26aa35ee4280074a580389538eed5185e08f1ea6bc521257ba81cbc",
+    "size": 2099973,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/friendsapp.pdf",
+    "local_path": "web/pdf/friendsapp.pdf",
+    "sha256": "0347a813024673ef9d3957324361b0afacae3aeda86ece786840b12f8e7d8acf",
+    "size": 793501,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/holidayhours2018.pdf",
+    "local_path": "web/pdf/holidayhours2018.pdf",
+    "sha256": "9ff7474ba78e6650a0414e47fa9dbfeec6cee6ed188f73804db0edade807ad7b",
+    "size": 412068,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/igdposter.pdf",
+    "local_path": "web/pdf/igdposter.pdf",
+    "sha256": "4cbf3427dface86aa6b8504a3d3bad47923a92f3f327273feccf4e1a84dd0ff5",
+    "size": 1037634,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/ill_policy.pdf",
+    "local_path": "web/pdf/ill_policy.pdf",
+    "sha256": "bbc03230d02aaa84e004f9c77c34b327e17bab79bc1af1401deee6bd40a0a2bb",
+    "size": 243251,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/international%20literacy%20day.pdf",
+    "local_path": "web/pdf/international literacy day.pdf",
+    "sha256": "f4f41508aad78da8085abc11cba6dbd2db4c7d3901e0557f8d4511de16828231",
+    "size": 927323,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/july418.pdf",
+    "local_path": "web/pdf/july418.pdf",
+    "sha256": "65d6c05d2076815d131fa72eebb749b41f582f57027be58beeefee6658660cbb",
+    "size": 303138,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/klinkenberg%209-20-14.pdf",
+    "local_path": "web/pdf/klinkenberg 9-20-14.pdf",
+    "sha256": "c72c83029a3e153dd151d43010bc9215a89c03ec6f3923dd431d2bf96efa3a55",
+    "size": 623118,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/local%20sounds%20flyer.pdf",
+    "local_path": "web/pdf/local sounds flyer.pdf",
+    "sha256": "c8ec581abcd2c2abcbaa56287d1def1c5a9302005bc87bcd616a255c34b9d2a6",
+    "size": 189262,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/lyndaflyer.pdf",
+    "local_path": "web/pdf/lyndaflyer.pdf",
+    "sha256": "bc1d4db14ba447a9d6c602eb3a5eee1af18a099ad3eefb262ed175acf4c20694",
+    "size": 359732,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/magazines.pdf",
+    "local_path": "web/pdf/magazines.pdf",
+    "sha256": "c228a0f874549a921a89327cd8e98d46ce05747f69eda1af13f9cc2ff50b8e8b",
+    "size": 303814,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/main%20closed%203-25-16.pdf",
+    "local_path": "web/pdf/main closed 3-25-16.pdf",
+    "sha256": "a6eab76e5ef6059b40afbc19ee0a40f7b69fa49a95d9b17613fa9eb1c236b7c9",
+    "size": 193274,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/mcdolefullpage.pdf",
+    "local_path": "web/pdf/mcdolefullpage.pdf",
+    "sha256": "d87abd9c0f6b516c9da4170e29b06415677feb2bf565f9c4ca57ba39388f2b7b",
+    "size": 340786,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/memorialday2018.pdf",
+    "local_path": "web/pdf/memorialday2018.pdf",
+    "sha256": "c3320ca2288f0f433108119495fa0b4afd85d2615c45971710124ed6d05b6fe1",
+    "size": 364024,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/microforms.pdf",
+    "local_path": "web/pdf/microforms.pdf",
+    "sha256": "9a4d477956edaac3cffe32d41912e3609a9e8847025249f1bd23b8463fda1629",
+    "size": 526895,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/newspapers.pdf",
+    "local_path": "web/pdf/newspapers.pdf",
+    "sha256": "f1f17a870ff862fe50ba403682990f4e8d8c2fb68330b68472dc99901391628c",
+    "size": 257246,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/onebookonecitywinners.pdf",
+    "local_path": "web/pdf/onebookonecitywinners.pdf",
+    "sha256": "143a1c1a5529308838f125db26a9fbd64edb862e922381c60440fd81695e8694",
+    "size": 642783,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/serials%20Newspapers%202017.pdf",
+    "local_path": "web/pdf/serials Newspapers 2017.pdf",
+    "sha256": "ef91f542af850ee3235c6692821edfb1199e11e7258b37f799f50fae55a426a0",
+    "size": 256081,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/sfbcenders.pdf",
+    "local_path": "web/pdf/sfbcenders.pdf",
+    "sha256": "17443ed8984469a62011596e025591c68e5791f0fb7aed31bd0dbfc27a102e66",
+    "size": 418231,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/sitechangemarch2016.pdf",
+    "local_path": "web/pdf/sitechangemarch2016.pdf",
+    "sha256": "4a861d2b4f0ef73e82016594f70e85d7cdcdbb99ba5842cd92a990bac48328a6",
+    "size": 1100253,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/sphistorybooks.pdf",
+    "local_path": "web/pdf/sphistorybooks.pdf",
+    "sha256": "1bddd46bb5ed21f48fcf2a224c664bbfb7ae6ef128bef75b04fad0dd97112ecb",
+    "size": 175606,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/sunshine%20state%202012-13%20gr%203-5.pdf",
+    "local_path": "web/pdf/sunshine state 2012-13 gr 3-5.pdf",
+    "sha256": "0b93959a39b8c09d66aafebada9aaa273fab3149e5a01b601f032777e92aa195",
+    "size": 257649,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/ukuleleposterbranches.pdf",
+    "local_path": "web/pdf/ukuleleposterbranches.pdf",
+    "sha256": "4f1a4413570b1b13798d3a5224e230b32bf519cf0b9a2e1feb3ef0c469501b5b",
+    "size": 940326,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/veterans2016.pdf",
+    "local_path": "web/pdf/veterans2016.pdf",
+    "sha256": "5b2270c64c65cc1ddad981052955dcb22f39169aae162a6a7201b7fb89fcc70e",
+    "size": 442139,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  },
+  {
+    "source_url": "https://splibraries.org/pdf/writing_a_winning_proposal.pdf",
+    "local_path": "web/pdf/writing_a_winning_proposal.pdf",
+    "sha256": "8430c4af399f815192632f3695887c206c16dc6411c01410d35225c17858a6cc",
+    "size": 247709,
+    "fetched_at": "2026-07-19",
+    "media_class": "document"
+  }
+]

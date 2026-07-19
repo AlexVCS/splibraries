@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{.Title}} · St. Petersburg Library System</title>
+  <meta name="description" content="{{.Description}}">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script defer src="/assets/js/site.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="utility">
+    <div class="wrap utility-inner">
+      <span class="utility-note">Seven neighborhood libraries · St. Petersburg, Florida</span>
+      <nav aria-label="Quick links">
+        <a href="/events">Events</a><a href="/locations">Locations</a><a href="/help/contact">Contact</a><a class="account" href="https://pplc.ent.sirsi.net/client/stpetersburg/search/patronlogin/https:$002f$002fpplc.ent.sirsi.net$002fclient$002fstpetersburg$002fsearch$002faccount$003f">My account ↗</a>
+      </nav>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <a class="brand" href="/" aria-label="St. Petersburg Library System home">
+        <img src="/assets/images/library-logo.png?v=2" alt="St. Petersburg Library System">
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span>Menu</span><i></i><i></i></button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <a href="/locations">Locations</a><a href="/events">Events</a><a href="/resources">Read & learn</a><a href="/services">Services</a><a href="/about">About</a><a href="/help">Help</a>
+      </nav>
+      <form class="site-search" action="/search" role="search"><label class="sr-only" for="site-q">Search this site</label><input id="site-q" name="q" type="search" placeholder="Search this site"><button type="submit">Search</button></form>
+    </div>
+  </header>
+
+  <main id="main">
+  {{if eq .Kind "home"}}
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Your city. Your library.</p>
+          <h1>Inform.<br><em>Connect.</em><br>Empower.</h1>
+          <p class="hero-lede">Seven neighborhood libraries, one shared collection, and countless ways to learn something new.</p>
+          <div class="hero-actions"><a class="button button-sun" href="https://pplc.ent.sirsi.net/client/en_US/stpetersburg/">Browse the catalog ↗</a><a class="button button-ghost" href="/locations">Find your library</a></div>
+        </div>
+        <div class="hero-visual reveal delay-1"><img src="/assets/images/branches/mirror-lake.jpg?v=2" alt="Mirror Lake Community Library beneath a bright Florida sky"><span class="photo-stamp">Since 1915<br>Mirror Lake</span></div>
+      </div>
+      <div class="sun-disc" aria-hidden="true"></div>
+    </section>
+    <section class="action-band" aria-label="Popular tasks"><div class="wrap action-grid">
+      <a href="https://pplc.ent.sirsi.net/client/en_US/stpetersburg/"><span>01</span><strong>Browse catalog</strong><small>Books, movies, music & more</small></a>
+      <a href="https://pplc.ent.sirsi.net/client/stpetersburg/search/patronlogin/https:$002f$002fpplc.ent.sirsi.net$002fclient$002fstpetersburg$002fsearch$002faccount$003f"><span>02</span><strong>My account</strong><small>Renew and manage holds</small></a>
+      <a href="/events"><span>03</span><strong>See events</strong><small>Programs across the city</small></a>
+      <a href="https://splibraries.libcal.com/spaces?lid=639"><span>04</span><strong>Reserve a room</strong><small>Meet, work, and gather</small></a>
+    </div></section>
+    <section class="section libraries-preview"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">Across St. Pete</p><h2>A library in your neighborhood</h2></div><a class="text-link" href="/locations">View all locations →</a></div><div class="location-strip">{{range .Locations}}<a class="location-tile" href="/locations/{{.Slug}}"><img src="{{.Image}}" alt="Exterior of {{.Name}}"><span><strong>{{.ShortName}}</strong><small>{{.Phone}}</small></span></a>{{end}}</div></div></section>
+    <section class="section resource-feature"><div class="wrap split"><div><p class="eyebrow">Open 24/7</p><h2>Your library card goes beyond the building.</h2><p>Borrow an audiobook on your morning walk, learn a language over lunch, or research local history after dark.</p><a class="button button-ink" href="/resources">Explore digital resources</a></div><div class="resource-stack"><a href="https://libbyapp.com/library/pplc"><b>Libby</b><span>eBooks · audiobooks · magazines</span></a><a href="https://www.hoopladigital.com/"><b>hoopla</b><span>Movies · music · comics</span></a><a href="https://splibraries.libguides.com/linkedinlearning"><b>LinkedIn Learning</b><span>Skills · software · careers</span></a></div></div></section>
+    <section class="section audience"><div class="wrap"><p class="eyebrow">Ages & stages</p><div class="audience-grid"><a href="/audiences/children"><span>For curious minds</span><strong>Children & families</strong></a><a href="/audiences/teens"><span>For what’s next</span><strong>Teens</strong></a><a href="/audiences/adults"><span>For lifelong learners</span><strong>Adults</strong></a></div></div></section>
+    <section class="mission"><div class="wrap"><blockquote>“The library enhances quality of life by providing comprehensive services for the St. Petersburg community.”</blockquote><a href="/about/mission">Our mission →</a></div></section>
+  {{else if eq .Kind "locations"}}
+    <section class="page-hero"><div class="wrap"><p class="eyebrow">Locations</p><h1>{{.Title}}</h1><p>{{.Description}}</p></div></section>
+    <section class="section"><div class="wrap location-grid">{{range .Locations}}<article class="location-card"><a href="/locations/{{.Slug}}"><img src="{{.Image}}" alt="Exterior of {{.Name}}"></a><div><p class="card-index">0{{.LibCalID}}</p><h2><a href="/locations/{{.Slug}}">{{.Name}}</a></h2><p>{{.Address}}</p><a href="tel:{{.Phone}}">{{.Phone}}</a></div></article>{{end}}</div></section>
+  {{else if eq .Kind "location"}}
+    <section class="location-hero"><div class="location-image"><img src="{{.Location.Image}}" alt="Exterior of {{.Location.Name}}"></div><div class="location-copy"><p class="eyebrow">Library location</p><h1>{{.Location.Name}}</h1><address>{{.Location.Address}}</address><a class="phone" href="tel:{{.Location.Phone}}">{{.Location.Phone}}</a><div class="hero-actions"><a class="button button-sun" href="https://www.google.com/maps/search/?api=1&query={{.Location.Address}}">Get directions ↗</a><a class="button button-ghost" href="/events">See events</a></div></div></section>
+    <section class="section"><div class="wrap location-details"><div><p class="eyebrow">This week</p><h2>Live library hours</h2><p>Hours are supplied by the library’s LibCal service and may change for holidays or special events.</p></div><iframe class="hours-frame" title="Live hours for {{.Location.Name}}" src="https://splibraries.libcal.com/widget/hours/grid?iid=3332&lid={{.Location.LibCalID}}" loading="lazy"></iframe></div></section>
+  {{else if eq .Kind "directory"}}
+    <section class="page-hero"><div class="wrap"><p class="eyebrow">Library online</p><h1>{{.Title}}</h1><p>{{.Description}}</p></div></section>
+    <section class="section"><div class="wrap"><div class="filter-row"><label for="directory-filter">Filter this directory</label><input id="directory-filter" type="search" placeholder="Try “language,” “newspaper,” or “printing”"></div><div class="directory-grid" data-filter-grid>{{if .Resources}}{{range .Resources}}<a class="directory-card" href="{{.URL}}"><span class="external">↗</span><h2>{{.Name}}</h2><p>{{.Description}}</p>{{if .Note}}<small>{{.Note}}</small>{{end}}</a>{{end}}{{else}}{{range .Services}}<a class="directory-card" href="{{.URL}}"><span class="external">↗</span><h2>{{.Name}}</h2><p>{{.Description}}</p>{{if .Note}}<small>{{.Note}}</small>{{end}}</a>{{end}}{{end}}</div></div></section>
+  {{else if eq .Kind "archive"}}
+    <section class="page-hero archive-hero"><div class="wrap"><p class="eyebrow">Preserved public record</p><h1>{{.Title}}</h1><p>{{.Description}}</p></div></section>
+    <section class="section"><div class="wrap"><div class="notice"><strong>Legacy archive</strong><p>These files are preserved from the linked public library site. Some describe past programs or superseded information.</p></div><div class="filter-row"><label for="archive-filter">Search documents</label><input id="archive-filter" type="search" placeholder="Filter by filename or collection"></div><ul class="document-list" data-filter-grid>{{range .Documents}}<li><a href="{{.Path}}"><span>PDF</span><strong>{{.Title}}</strong><small>{{.Category}}</small></a></li>{{end}}</ul></div></section>
+  {{else if eq .Kind "search"}}
+    <section class="page-hero"><div class="wrap"><p class="eyebrow">Search</p><h1>{{.Title}}</h1><form class="search-large" action="/search"><label for="search-page-q">What are you looking for?</label><div><input id="search-page-q" name="q" value="{{.Query}}" type="search" autofocus><button class="button button-sun">Search</button></div></form></div></section>
+    <section class="section"><div class="wrap narrow">{{if .Query}}<p class="result-count">{{len .Results}} results for “{{.Query}}”</p>{{end}}{{range .Results}}<article class="search-result"><small>{{.Type}}</small><h2><a href="{{.URL}}">{{.Title}}</a></h2><p>{{.Summary}}</p></article>{{else}}{{if .Query}}<div class="empty-state"><h2>No matches yet</h2><p>Try a branch name, a service such as “printing,” or a resource such as “language.”</p></div>{{end}}{{end}}</div></section>
+  {{else}}
+    <section class="page-hero"><div class="wrap"><p class="eyebrow">{{.Page.Kicker}}</p><h1>{{.Page.Title}}</h1><p>{{.Page.Summary}}</p></div></section>
+    <section class="section"><div class="wrap reading-layout"><article class="prose">{{if .Page.DisplayOnly}}<div class="notice warning"><strong>Display only</strong><p>Submission is unavailable on this recreation. No personal information is collected.</p></div>{{end}}{{range .Page.Sections}}<section><h2>{{.Title}}</h2><p>{{.Body}}</p>{{range .Links}}<p><a class="text-link" href="{{.URL}}">{{.Name}} →</a></p>{{end}}</section>{{end}}</article><aside class="source-card"><p class="eyebrow">Source note</p><h2>Preserved with care</h2><p>This information was recreated from the linked St. Petersburg Library System website.</p><a href="{{.Page.Source}}">View legacy source ↗</a></aside></div></section>
+    {{if eq .Path "/events"}}<section class="section calendar-section"><div class="wrap"><iframe class="calendar-frame" title="St. Petersburg Library System live events calendar" src="https://api3.libcal.com/embed_calendar.php?iid=3332&cal_id=2830&w=900&h=800&dv=month&st=0&we=1&hl=prev%2Cnext%20today&hc=title&hr=basicWeek%20agendaDay%2CagendaWeek%2Cmonth" loading="lazy"></iframe><p><a class="text-link" href="https://splibraries.libcal.com/calendar">Open the calendar directly ↗</a></p></div></section>{{end}}
+  {{end}}
+  </main>
+
+  <footer class="footer"><div class="wrap footer-grid"><div><img src="/assets/images/library-logo.png?v=2" alt="" class="footer-logo"><p>Inform. Connect. Empower.</p></div><div><h2>Explore</h2><a href="/locations">Locations</a><a href="/events">Events</a><a href="/resources">Resources</a><a href="/services">Services</a></div><div><h2>Library</h2><a href="/about">About</a><a href="/about/policies">Policies</a><a href="/help/faq">FAQ</a><a href="/archive">Public archive</a></div><div><h2>Get help</h2><a href="/help/contact">Contact</a><a href="https://askalibrarian.org/local.php?LibraryName=St%20Petersburg%20Library%20System&DepartmentNumber=22895">Ask a Librarian ↗</a><p class="fine-print">Recreation of public information from splibraries.org. This Render deployment is not presented as the official city website.</p></div></div><div class="wrap footer-bottom"><span>© {{.Year}} St. Petersburg Library System recreation</span><span>Built with GoFastr</span></div></footer>
+</body>
+</html>
