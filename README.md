@@ -2,6 +2,8 @@
 
 A modern, accessible recreation of the public information at [splibraries.org](https://splibraries.org/), built as a single Go binary with [GoFastr](https://github.com/DonaldMurillo/gofastr).
 
+**Live site:** [splibraries-alexvcs.onrender.com](https://splibraries-alexvcs.onrender.com/)
+
 ## Run locally
 
 ```bash
